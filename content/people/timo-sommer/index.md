@@ -2,7 +2,7 @@
 title: "Timo Sommer"
 role: "Postdoctoral Researcher"
 photo: "avatar.jpg"
-email: ""
+email: "timo.sommer@uv.es"
 orcid: ""
 website: ""
 weight: 15
